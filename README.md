@@ -120,6 +120,18 @@ The project was tested for:
 
 ---
 
+## Visual Documentation
+
+### Homepage
+![Homepage](screenshots/homepage.png)
+
+### Mobile View
+![Mobile View](screenshots/mobile-view.png)
+
+### Project Section
+![Project Section](screenshots/project-section.png)
+---
+
 ## Author
 
 **Your Full Name**

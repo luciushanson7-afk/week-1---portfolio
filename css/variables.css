@@ -1,0 +1,21 @@
+:root {
+    /* Color Palette */
+    --primary-color: #1e90ff;
+    --secondary-color: #111111;
+    --background-color: #ffffff;
+    --text-color: #333333;
+    --light-gray: #f4f4f4;
+
+    /* Typography */
+    --font-main: Arial, Helvetica, sans-serif;
+
+    /* Spacing System */
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 1.5rem;
+    --spacing-lg: 2.5rem;
+
+    /* Border Radius */
+    --radius-sm: 4px;
+    --radius-md: 6px;
+}

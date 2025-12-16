@@ -107,7 +107,7 @@ The project was tested for:
 
 ## Screenshots
 
-(Add screenshots of the website here if required by submission guidelines.)
+Screenshots are uploaded for understanding
 
 ---
 
@@ -118,18 +118,6 @@ The project was tested for:
 * Add more projects and detailed descriptions
 * Integrate backend for contact form submission
 
----
-
-## Visual Documentation
-
-### Homepage
-![Homepage](screenshots/homepage.png)
-
-### Mobile View
-![Mobile View](screenshots/mobile-view.png)
-
-### Project Section
-![Project Section](screenshots/project-section.png)
 ---
 
 ## Author
